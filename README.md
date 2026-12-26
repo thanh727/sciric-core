@@ -1,6 +1,6 @@
 # SciRIC Unified Core
 
-SciRIC Unified Core 0.1.8 Open Beta installs a local command line, Codex
+SciRIC Unified Core 0.1.9 Open Beta installs a local command line, Codex
 marketplace and versioned module registry. This public edition contains
 26 capabilities from CRO, CEE and its two Builders, APS, BSS and Editorial
 Board. The public profile is independent of the existing private SciRIC
@@ -15,7 +15,7 @@ checksum, then use a dedicated home and state directory:
 ```sh
 export CODEX_HOME="$HOME/.codex-sciric-open-beta"
 export SCIRIC_STATE="$HOME/.local/share/sciric-open-beta"
-python3 SciRIC-Core-0.1.8.zip install --sha256 SHA256_FROM_RELEASE
+python3 SciRIC-Core-0.1.9.zip install --sha256 SHA256_FROM_RELEASE
 "$SCIRIC_STATE/bin/sciric" doctor
 ```
 

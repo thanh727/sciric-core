@@ -97,6 +97,7 @@
       "skills/editorial-board/SKILL.md": "01e4b5c2efb247771267c20565783deae8a0205c2fbcee3456ff56a0b8727559",
       "skills/editorial-editor/SKILL.md": "62d1e55a11f06d8a348725f2f1d6e015a5509ae7518c0033ee39459374f53dcb"
     },
+    "commit": "49afb8836c2a470e1c55abe889944f809c78058b",
     "manifest": ".codex-plugin/plugin.json",
     "manifest_sha256": "a820791c5b3500caaa674bc5040a06af5edf2044cff020460144609f893769d5",
     "marketplace": "sciric-unified-local",
@@ -108,6 +109,7 @@
       "editorial-board": "01e4b5c2efb247771267c20565783deae8a0205c2fbcee3456ff56a0b8727559",
       "editorial-editor": "62d1e55a11f06d8a348725f2f1d6e015a5509ae7518c0033ee39459374f53dcb"
     },
+    "source_repo": "thanh727/editorial-board",
     "version": "0.1.0"
   }
 }
