@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "goal": {
+    "id": "replace-with-goal-id",
+    "domain": "replace-with-domain",
+    "audience": "non-coding research scientist",
+    "mode": "DISCOVERY_ONLY",
+    "as_of": "2026-12-13",
+    "max_candidates": 5,
+    "max_builds": 0,
+    "selected_for_build": [],
+    "strategy_version": "DUAL_TRACK_V1"
+  },
+  "registry": {
+    "inspected": false,
+    "snapshot": "replace-with-tool-registry-inventory-path"
+  },
+  "sources": [],
+  "candidates": []
+}

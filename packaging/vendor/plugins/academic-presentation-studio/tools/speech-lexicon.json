@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "entries": [
+    {"term":"do","context":"vi","language":"vi","pronunciation":"do","backends":{"kokoro_ipa":"zˈɔ"},"status":"approved","source":"Vietnamese unmarked d onset and open o, checked against vig2p Vietnamese phoneme controls. Acoustic review pending.","version":"1","level":"core"},
+    {"term":"do","context":"en","language":"en","pronunciation":"preserve","status":"approved","source":"English word in an English Presenter Script.","version":"1","level":"core"},
+    {"term":"PCR","context":"vi","language":"vi","pronunciation":"pê xê e rờ","status":"approved","source":"Vietnamese local spelling of the three initials, retained from APS pilot pronunciation profile.","version":"1","level":"domain"},
+    {"term":"MIC","context":"vi","language":"vi","pronunciation":"em i xê","status":"approved","source":"Vietnamese local initialism from APS pilot profile.","version":"1","level":"domain"},
+    {"term":"FICI","context":"vi","language":"vi","pronunciation":"ép i xê i","status":"approved","source":"Vietnamese local initialism from APS pilot profile.","version":"1","level":"domain"},
+    {"term":"AUC","context":"vi","language":"vi","pronunciation":"a u xê","status":"approved","source":"Initialism spelled with Vietnamese letter names.","version":"1","level":"domain"},
+    {"term":"CI","context":"vi","language":"vi","pronunciation":"xê i","status":"approved","source":"Initialism spelled with Vietnamese letter names.","version":"1","level":"domain"},
+    {"term":"p","context":"vi","language":"vi","pronunciation":"pê","status":"approved","source":"Spoken statistical symbol in Vietnamese.","version":"1","level":"domain"},
+    {"term":"16S","context":"vi","language":"vi","pronunciation":"mười sáu ét","status":"approved","source":"Numerical target and letter kept together.","version":"1","level":"domain"},
+    {"term":"23S","context":"vi","language":"vi","pronunciation":"hai mươi ba ét","status":"approved","source":"Numerical target and letter kept together.","version":"1","level":"domain"},
+    {"term":"RNA-seq","context":"any","language":"en","pronunciation":"RNA seq","status":"approved","source":"Established English method name, separated for speech.","version":"1","level":"domain"},
+    {"term":"Whole-genome sequencing","context":"any","language":"en","pronunciation":"preserve","status":"approved","source":"Retain the English method name.","version":"1","level":"domain"},
+    {"term":"Random Forest","context":"any","language":"en","pronunciation":"preserve","status":"approved","source":"Retain the English method name as one span.","version":"1","level":"domain"},
+    {"term":"XGBoost","context":"any","language":"en","pronunciation":"X G Boost","status":"approved","source":"Letter names followed by the English word Boost.","version":"1","level":"domain"},
+    {"term":"Population genomics","context":"any","language":"en","pronunciation":"preserve","status":"approved","source":"Keep English scientific phrase intact.","version":"1","level":"domain"},
+    {"term":"Multilocus sequence typing","context":"any","language":"en","pronunciation":"preserve","status":"approved","source":"Keep English method phrase intact.","version":"1","level":"domain"},
+    {"term":"Antimicrobial resistance","context":"any","language":"en","pronunciation":"preserve","status":"approved","source":"Keep English term intact.","version":"1","level":"domain"},
+    {"term":"Helicobacter pylori","context":"any","language":"la","pronunciation":"preserve","status":"approved","source":"Keep the approved binomial. No enforced Latin accent.","version":"1","level":"domain"},
+    {"term":"Streptococcus suis","context":"any","language":"la","pronunciation":"preserve","status":"approved","source":"Keep the approved binomial. No enforced Latin accent.","version":"1","level":"domain"}
+  ]
+}

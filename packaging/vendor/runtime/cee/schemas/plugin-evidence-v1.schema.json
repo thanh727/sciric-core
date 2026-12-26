@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:cee:plugin-evidence-v1",
+  "title": "CEE local plugin checkpoint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "project", "turn", "event", "reference", "body"],
+  "properties": {
+    "schema": {"const": "cee.plugin-evidence.v1"},
+    "project": {"$ref": "#/$defs/id"},
+    "turn": {"$ref": "#/$defs/id"},
+    "reference": {"$ref": "#/$defs/id"},
+    "event": {
+      "enum": ["usage", "produced", "review", "feedback", "corrective_action", "validated", "owner_decision", "assessment", "guidance_applied"]
+    },
+    "body": {"type": "object"}
+  },
+  "allOf": [
+    {"if": {"properties": {"event": {"const": "usage"}}}, "then": {"properties": {"body": {"$ref": "urn:cee:selective-v1"}}}},
+    {"if": {"properties": {"event": {"enum": ["produced", "review", "feedback", "corrective_action", "validated"]}}},
+     "then": {"properties": {"body": {"$ref": "urn:cee:revision-v1"}}}},
+    {"if": {"properties": {"event": {"const": "assessment"}}}, "then": {"properties": {"body": {"$ref": "urn:cee:review-v1"}}}},
+    {"if": {"properties": {"event": {"const": "owner_decision"}}}, "then": {"properties": {"body": {"$ref": "#/$defs/ownerDecision"}}}},
+    {"if": {"properties": {"event": {"const": "guidance_applied"}}}, "then": {"properties": {"body": {"$ref": "#/$defs/application"}}}}
+  ],
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"},
+    "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "ownerDecision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["session", "task", "artifact", "revision", "artifact_sha256", "decision", "defects"],
+      "properties": {
+        "session": {"$ref": "#/$defs/id"},
+        "task": {"$ref": "#/$defs/id"},
+        "artifact": {"$ref": "#/$defs/id"},
+        "revision": {"$ref": "#/$defs/id"},
+        "artifact_sha256": {"$ref": "#/$defs/sha256"},
+        "decision": {"enum": ["accepted", "rejected", "accepted_limitation", "pending"]},
+        "defects": {"type": "array", "maxItems": 16, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}}
+      }
+    },
+    "application": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["session", "task", "delivery", "lesson", "revision"],
+      "properties": {
+        "session": {"$ref": "#/$defs/id"},
+        "task": {"$ref": "#/$defs/id"},
+        "delivery": {"$ref": "#/$defs/id"},
+        "lesson": {"$ref": "#/$defs/id"},
+        "revision": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

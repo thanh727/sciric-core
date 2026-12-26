@@ -1,0 +1,362 @@
+{
+  "$id": "urn:cee:selective-v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "artifact": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "artifact": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+              "type": "string"
+            },
+            "revision": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "artifact",
+            "revision"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "assessment": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "category": {
+              "enum": [
+                "NEW_DEFECT",
+                "NEW_METHOD",
+                "NEW_REQUIREMENT",
+                "OWNER_CORRECTION",
+                "POLICY_CHANGE",
+                "RECURRING_DEFECT",
+                "REVIEW_GAP",
+                "VALIDATED_FIX"
+              ]
+            },
+            "exclusions": {
+              "items": {
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              },
+              "maxItems": 16,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "facts": {
+              "items": {
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              },
+              "maxItems": 16,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "limitations": {
+              "items": {
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              },
+              "maxItems": 16,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "problem": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+              "type": "string"
+            },
+            "promotion_authority": {
+              "enum": [
+                "independent_review",
+                "owner_and_independent_review"
+              ]
+            },
+            "proposal": {
+              "anyOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "additionalProperties": false,
+                  "properties": {
+                    "applicability": {
+                      "additionalProperties": false,
+                      "properties": {
+                        "environment": {
+                          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                          "type": "string"
+                        },
+                        "requires": {
+                          "items": {
+                            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                            "type": "string"
+                          },
+                          "maxItems": 16,
+                          "type": "array",
+                          "uniqueItems": true
+                        },
+                        "task_family": {
+                          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "environment",
+                        "requires",
+                        "task_family"
+                      ],
+                      "type": "object"
+                    },
+                    "authority": {
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                      "type": "string"
+                    },
+                    "category": {
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                      "type": "string"
+                    },
+                    "finding": {
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                      "type": "string"
+                    },
+                    "guidance": {
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                      "type": "string"
+                    },
+                    "topic": {
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "applicability",
+                    "authority",
+                    "category",
+                    "finding",
+                    "guidance",
+                    "topic"
+                  ],
+                  "type": "object"
+                }
+              ]
+            },
+            "reference": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+              "type": "string"
+            },
+            "relationship": {
+              "enum": [
+                null,
+                "CONFLICTING_EVIDENCE",
+                "CORROBORATING_EVIDENCE",
+                "EXACT_DUPLICATE",
+                "INSUFFICIENT_EVIDENCE",
+                "MATERIAL_CHANGE",
+                "NEW_LESSON_CANDIDATE",
+                "NEW_OBSERVATION_OF_KNOWN_DEFECT",
+                "NEW_ROOT_CAUSE",
+                "NEW_VALIDATION_EVIDENCE",
+                "REGRESSION_EVIDENCE",
+                "SEMANTICALLY_EQUIVALENT"
+              ]
+            },
+            "relationship_reference": {
+              "anyOf": [
+                {
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "required_validation": {
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+              "type": "string"
+            },
+            "root_cause": {
+              "anyOf": [
+                {
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "scope_level": {
+              "enum": [
+                "ARTIFACT_SPECIFIC",
+                "CROSS_PACKAGE",
+                "GLOBAL_OWNER_POLICY",
+                "PACKAGE_WIDE",
+                "PROJECT_SPECIFIC",
+                "SKILL_SPECIFIC",
+                "WORKFLOW_SPECIFIC"
+              ]
+            },
+            "signature_fields": {
+              "items": {
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                "type": "string"
+              },
+              "maxItems": 16,
+              "type": "array",
+              "uniqueItems": true
+            },
+            "source_sha256": {
+              "pattern": "^[a-f0-9]{64}$",
+              "type": "string"
+            },
+            "validation": {
+              "anyOf": [
+                {
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "category",
+            "exclusions",
+            "facts",
+            "limitations",
+            "problem",
+            "promotion_authority",
+            "proposal",
+            "reference",
+            "relationship",
+            "relationship_reference",
+            "required_validation",
+            "root_cause",
+            "scope_level",
+            "signature_fields",
+            "source_sha256",
+            "validation"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "feedback_class": {
+      "enum": [
+        "artifact_revision",
+        "development_directive",
+        "explicit_policy",
+        "ordinary",
+        "reusable_feedback"
+      ]
+    },
+    "feedback_reference": {
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "general_workflow": {
+      "type": "boolean"
+    },
+    "opportunity": {
+      "enum": [
+        "material",
+        "none",
+        "potential"
+      ]
+    },
+    "policy_reference": {
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "schema": {
+      "const": "cee.selective.v1"
+    },
+    "session": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "task": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "trigger": {
+      "enum": [
+        "completion",
+        "feedback",
+        "generated_guidance",
+        "learning_pipeline",
+        "milestone",
+        "revision",
+        "scheduled_reporting"
+      ]
+    },
+    "usage": {
+      "enum": [
+        "DISCOVERED",
+        "INSTALLED",
+        "INSTRUCTIONS_READ",
+        "NOT_USED",
+        "USAGE_UNCERTAIN",
+        "USED"
+      ]
+    },
+    "usage_reference": {
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "artifact",
+    "assessment",
+    "feedback_class",
+    "feedback_reference",
+    "general_workflow",
+    "opportunity",
+    "policy_reference",
+    "schema",
+    "session",
+    "task",
+    "trigger",
+    "usage",
+    "usage_reference"
+  ],
+  "type": "object"
+}

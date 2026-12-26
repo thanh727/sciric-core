@@ -1,0 +1,15 @@
+{
+  "capability_id": "example.read-qc",
+  "capability_version": "0.1.0",
+  "tool": {"name": "REPLACE", "version": "REPLACE", "runtime": "REPLACE"},
+  "purpose": "REPLACE",
+  "inputs": [{"type": "fastq-paired", "constraints": ["matching sample identifiers"]}],
+  "outputs": [{"type": "read-qc-report", "schema": "REPLACE"}],
+  "parameters": {"scientific_defaults": {}, "validated_ranges": {}},
+  "applicability": {"supported": ["REPLACE"], "unsupported": ["REPLACE"]},
+  "resources": {"cpu": "REPLACE", "memory": "REPLACE", "disk": "REPLACE"},
+  "references": [],
+  "validation_status": "NOT_READY",
+  "validation_evidence_ids": [],
+  "known_limitations": []
+}

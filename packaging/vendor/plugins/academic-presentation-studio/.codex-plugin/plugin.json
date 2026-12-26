@@ -1,0 +1,10 @@
+{
+  "name": "academic-presentation-studio",
+  "version": "0.4.2",
+  "description": "Direct, produce and review academic PowerPoint presentations with verified evidence, local asset provenance and accessible delivery.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Academic Presentation Studio",
+    "shortDescription": "Personalized academic PowerPoint presentations"
+  }
+}

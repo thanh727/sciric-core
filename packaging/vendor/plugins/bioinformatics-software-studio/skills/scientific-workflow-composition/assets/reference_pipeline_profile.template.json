@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "pipeline_id": "example-pipeline-id",
+  "recipe_version": "0.1.0",
+  "validation_status": "NOT_READY",
+  "scientific_goal": "Describe biological question",
+  "supported_outputs": ["scientific-output-type"],
+  "applicability": {
+    "assays": ["specified-assay"],
+    "organisms": ["specified-organism"],
+    "input_types": ["typed-input"],
+    "study_designs": ["specified-study-design"],
+    "min_biological_replicates": 1,
+    "unsupported": ["List known exclusions"]
+  },
+  "parameter_bounds": {},
+  "capability_ids": ["existing-capability-id"],
+  "method_and_tool_versions": {},
+  "validation_evidence_ids": [],
+  "known_limitations": ["No scientific validation yet"],
+  "runner": "shared_harness"
+}

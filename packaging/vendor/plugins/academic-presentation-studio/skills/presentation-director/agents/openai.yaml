@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Presentation Director"
+  short_description: "Lead an academic deck from evidence to review"
+  default_prompt: "Use $presentation-director to prepare and review an academic presentation from my authorized materials."

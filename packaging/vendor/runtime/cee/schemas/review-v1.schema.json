@@ -1,0 +1,76 @@
+{
+  "$id": "urn:cee:review-v1",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "eligible": {
+      "type": "boolean"
+    },
+    "lesson": {
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "metric": {
+      "enum": [
+        "defect_recurrence",
+        "feedback_capture",
+        "guidance_validation",
+        "improvement_integration",
+        "learning_precision",
+        "no_learning_fast_path",
+        "unnecessary_learning"
+      ]
+    },
+    "reference": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "revision": {
+      "minimum": 1,
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "schema": {
+      "const": "cee.review.v1"
+    },
+    "subject": {
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+      "type": "string"
+    },
+    "successful": {
+      "type": "boolean"
+    },
+    "validation": {
+      "anyOf": [
+        {
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "eligible",
+    "lesson",
+    "metric",
+    "reference",
+    "revision",
+    "schema",
+    "subject",
+    "successful",
+    "validation"
+  ],
+  "type": "object"
+}

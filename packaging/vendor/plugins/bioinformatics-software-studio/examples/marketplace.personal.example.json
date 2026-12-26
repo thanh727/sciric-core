@@ -1,0 +1,10 @@
+{
+  "name": "bioinformatics-local",
+  "interface": {"displayName": "Local Scientific Plugins"},
+  "plugins": [{
+    "name": "bioinformatics-software-studio",
+    "source": {"source": "local", "path": "./.codex/plugins/bioinformatics-software-studio"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Developer Tools"
+  }]
+}

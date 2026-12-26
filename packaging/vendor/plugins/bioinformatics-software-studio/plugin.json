@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bioinformatics-software-studio",
+  "version": "0.6.2",
+  "description": "Scientific software studio with opt-in continuous pipeline development campaigns, 20-pipeline checkpoints, validated-pipeline-first composition, reusable tool registry, independent science QA, Manual-first UX and results-only archives.",
+  "keywords": [
+    "bioinformatics",
+    "scientific-software",
+    "workflows",
+    "quality-assurance",
+    "researcher-ux",
+    "codex",
+    "pipeline-development"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Bioinformatics Software Studio",
+        "shortDescription": "Build scientific software",
+        "longDescription": "A multi-skill engineering studio for creating, validating, releasing and maintaining bioinformatics software. It works across independent research software projects, favors reusable tools and transparent scientific reasoning, and performs evidence-backed QA before owner review. The skills use the repository and execution tools available in the current environment; no external service or sensitive data upload is required.",
+        "developerName": "Private Development",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Scientific software goal orchestration",
+          "Literature-grounded pipeline research, gap mapping and bounded autonomous expansion",
+          "Reusable bioinformatics tool adapters",
+          "Manual-first research interfaces",
+          "Evidence-based scientific validation",
+          "Simulated novice usability studies",
+          "Regression, release and maintenance",
+          "Results-only scientific data archiving and safe managed-data cleanup",
+          "Dual-track Manual pipeline library and reusable capability coverage",
+          "Validated-pipeline-first workflow composition and applicability profiles",
+          "Zero-new-code shared-harness composition verification",
+          "Opt-in continuous Codex CLI campaign with STOP/resume and 20-pipeline review checkpoints"
+        ],
+        "defaultPrompt": [
+          "Use Scientific Studio Orchestrator to build and test this bioinformatics feature from one goal to one verified handoff.",
+          "Use Scientific Campaign Orchestrator for a long-running campaign: research once, build/verify one pipeline at a time, stop only on STOP, safety gates, or every 20 validated new pipelines in batch20 mode.",
+          "Use Scientific Workflow Composition to select a validated reference pipeline first; if unsuitable, adapt or compose compatible reusable capabilities with independent scientific validation.",
+          "Research missing pipelines using Bioinformatics Pipeline Research, compare methods and licensed real datasets, then build at most one evidence-ready candidate within this Goal.",
+          "Run Novice Usability Lab on this research application without modifying user data.",
+          "Use Bioinformatics Maintenance to upgrade dependencies and preserve old research projects.",
+          "Use Scientific Data Lifecycle to archive validated example studies as results-only and plan safe cleanup without touching user originals."
+        ],
+        "brandColor": "#176B6B",
+        "brandColorDark": "#72D0C6",
+        "logo": "./assets/logo.svg",
+        "composerIcon": "./assets/composer-icon.svg"
+      },
+      "onboardingSkill": "./skills/scientific-studio-orchestrator/SKILL.md"
+    }
+  }
+}

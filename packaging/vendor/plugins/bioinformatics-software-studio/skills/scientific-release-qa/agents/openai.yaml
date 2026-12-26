@@ -1,0 +1,3 @@
+interface:
+  display_name: "Scientific Release Qa"
+  short_description: "Verify regressions, data integrity and release handoffs"

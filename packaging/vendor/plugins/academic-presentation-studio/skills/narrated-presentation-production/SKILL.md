@@ -1,0 +1,17 @@
+---
+name: narrated-presentation-production
+description: Execute a final APS Presenter Script as synchronized narrated video or audio. Use through Presentation Director for eligible internal rehearsal, or on an explicit request for standalone narrated media.
+---
+
+# Narrated presentation production
+
+Presentation Director automatically uses this execution workflow for eligible [internal rehearsals](../../standards/rehearsal.md). Keep those artifacts local. Standalone video and audio require an explicit request. Use the agreed final PowerPoint, Presenter Script, delivery states, narration language and authorized voice. The script is the source of every spoken word. Preserve the original deck, script, scientific values and approved delivery actions.
+
+If a standalone PowerPoint has no script, use the existing [Presenter Script workflow](../../standards/presenter.md) with the presentation-director and academic-storytelling skills to prepare a final script for that exact deck. Work from the existing slides and notes and use a copy for export. Confirm which version of the script the user wants to record before synthesis. Do not run a separate narrative, literature, analysis, design or audience-review workflow as part of media production.
+
+1. Verify the final script bundle. Render the exact delivery deck. Check playback in PowerPoint for motion, triggers and the order of disclosure. For native motion use verified capture assets where supported. Use the APS progressive deck and explicit overlays when the delivery is represented by verified renders and timed annotations.
+2. Use [VieNeu-TTS v3 Turbo and Trúc Ly by default for Vietnamese or Vietnamese–English](../../standards/vieneu-default.md). Keep the existing voice selection for English-only speech and honor explicit local alternatives. Disclose first-use downloads and license before APS-managed provisioning. Prepare the [execution specification](../../standards/narrated-media.md), including any timed visual action. Keep the approved script text and caption authority. Review the derived numerical and pronunciation decisions and preserve one speaker across the track. Transfer no scientific narration to an external voice service.
+3. Read the entire script with the matching slides. Use the [multilingual planning and speech assessment standard](../../standards/speech-review.md) to annotate meaningful ambiguous spans and choose one voice for the track. Maintain the Presenter Script and captions exactly. When the independent local reviewer needs its first setup, disclose the pinned model and download terms and let APS provision the cache after approval.
+4. Run APS narrate and verify-narration for standalone output. Use rehearse for internal playback and attach the speech review and gate to the audience packet. Review the accepted and unresolved findings. Apply the [context-aware VieNeu delivery pace](../../standards/vieneu-default.md) and normalize media timing after corrections. For an agreed pace-only revision reuse the verified source narration PCM. Inspect reveal and cue timing, and report the actual listening or analysis modality. Provide the media, captions, measured timeline and Speech-Review.json. Export only a clearly identified inspection draft when the quality gate remains partial or requires correction.
+
+Follow the Director requirements in the bound Presenter Script for narration language, duration and animation. Preserve the approved spoken text, and verify the actual delivery against those requirements.

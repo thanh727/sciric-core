@@ -1,0 +1,113 @@
+{
+  "aps": {
+    "bundle": true,
+    "commit": "cc68d990a22c19f27b1aecddb018e54226b5f31b",
+    "installed_tree_sha256": "e1ce2ce24513fd44e6533875731c27f682b26ab61892d0b97541336643b3e0e4",
+    "manifest": ".codex-plugin/plugin.json",
+    "manifest_sha256": "d12d3cc5f5b62118471f48de30c1bbeb4548c52bf7c5bb25811cf81212816865",
+    "marketplace": "sciric-unified-local",
+    "plugin": "academic-presentation-studio",
+    "redistribution": "MIT; third-party dependencies are separately installed",
+    "runtime_tree_sha256": "e1ce2ce24513fd44e6533875731c27f682b26ab61892d0b97541336643b3e0e4",
+    "skills": {
+      "academic-slide-design": "20246d1fb99859a2c6bf909b961578efd8d9ab898f2fc02a20a9ffaabc021dfb",
+      "academic-storytelling": "97968fd59f6683b8126cd3096adc55e9889cd97593339b9417d7b10c0654be04",
+      "narrated-presentation-production": "04f2ea737520aa4b313b8b68089f2d1e24c5432d5e290c655da7aa3e42c34aba",
+      "powerpoint-production": "9a41ba0aa1fa415956a44249bbedd417d87fe185eeb9a0e4ad4313c4317e8530",
+      "presentation-director": "bfd24c7f2b1ad821af0578b98bf167b9860f4a66eb62a4f5e1057ff262de24cf",
+      "presentation-personalization": "e49d258108c9909aac380b5cc6ffb747da92742dde08e5267feb601bc89961eb",
+      "scientific-asset-production": "27abae6a7cc516dcfdec98f15e1c66d8845f7dfc992dc58dbebca75820c3a589"
+    },
+    "source_repo": "thanh727/academic-presentation-studio-open-beta",
+    "source_tree_sha256": "9b096f8299a78c1d64a358bd25754434f9232203135f99c70e3ee4b122b33691",
+    "version": "0.4.2"
+  },
+  "bss": {
+    "bundle": true,
+    "commit": "99715f704c668c76e6cb6131442deed0833d7308",
+    "installed_tree_sha256": "098e6d0a4743b667b9f8570368fa236f052478f6f79d4302992a35a1cb869408",
+    "manifest": ".codex-plugin/plugin.json",
+    "manifest_sha256": "00d834d80039a4a1c60e4fd9bf31960790d79c5f0dcaa4736375f62d49cab50b",
+    "marketplace": "sciric-unified-local",
+    "plugin": "bioinformatics-software-studio",
+    "redistribution": "MIT; third-party dependencies are separately installed",
+    "runtime_tree_sha256": "098e6d0a4743b667b9f8570368fa236f052478f6f79d4302992a35a1cb869408",
+    "skills": {
+      "bioinformatics-maintenance": "2f6ee321c1b7163c9609d2d2e6138e486033529dd79795f355b94c1a2c67d3c8",
+      "bioinformatics-pipeline-research": "3555b48f98563521eecedf9605883a274940855919d4b630922ac3316133a17f",
+      "bioinformatics-tool-integration": "fd509c663291373a20a286068f552d3dbba8f4ffb5bba944ada3bc67f9652682",
+      "novice-usability-lab": "22e5d002ef38e14115d4f50e30731855a4430102f4dc04342b98e60efa27bba0",
+      "scientific-campaign-orchestrator": "a198b898e786cd3610d1aeb5bfa5b7b0e333a6b55f352f49a896705f93ec41af",
+      "scientific-data-lifecycle": "35d9fb8109d1173812dacf2163bb229d7fa6537efeaebd0cecefb7361068aa8e",
+      "scientific-product-blueprint": "22b48f78013a3c543b285eca5ecf8e8bb7bdd91c275535fb526b60aa07ad7341",
+      "scientific-release-qa": "0dda67de682fe6c3daad1a10e3d6b56180da0f365e1a909142b2a157c105be94",
+      "scientific-studio-orchestrator": "7037328af0c065d66b1496fc843b752f3a69ec5ce152a9a0c80db4f22ebcfcf9",
+      "scientific-validation": "e10b894f21cbf8a3991941ac73ab20987ff4937415ac7dc074041974483d23b2",
+      "scientific-workbench-ux": "0e6490b0f06cc3de45bf89ff8aa8a23ae4292694b6308ce9d91bfc6994f26496",
+      "scientific-workflow-composition": "ff7c0d40984aa71fde9e52416aafaa9103154ee89caaae0bd6f68e5968b26eda",
+      "studio-plugin-maintenance": "361c048f1994f749a5213e9bbeb18585c1ea9c637f32363f3a3db6b1141f412a"
+    },
+    "source_repo": "thanh727/bioinformatics-software-studio-open-beta",
+    "source_tree_sha256": "098e6d0a4743b667b9f8570368fa236f052478f6f79d4302992a35a1cb869408",
+    "version": "0.6.2"
+  },
+  "cee": {
+    "bundle": true,
+    "commit": "e6a63f91a3bf1216527935e31bc8897529d0aa72",
+    "installed_tree_sha256": "0db7dcff69a1a8d6009554bb3a76310bf2a5bc0a2675aa95a50f9e528d8d3873",
+    "manifest": ".codex-plugin/plugin.json",
+    "manifest_sha256": "5805295d81a4f50cd55d56da564929472f0a26e2127eed7b03a0b29f170169c1",
+    "marketplace": "sciric-unified-local",
+    "plugin": "cee",
+    "redistribution": "MIT; third-party dependencies are separately installed",
+    "runtime_tree_sha256": "0db7dcff69a1a8d6009554bb3a76310bf2a5bc0a2675aa95a50f9e528d8d3873",
+    "skills": {
+      "cee-build-plugin": "77ca9ea3b5ec3a7e7dc8979e1316caa8c71e009830236e41031017550cd7598a",
+      "cee-build-skill": "ff6bb04132f915c8a384e69b6e32db724f217e185395d3a8a7e4363808bce52c",
+      "cee-last": "b7ecad7ccaae3ecc004ed4064b9a0cbc570b4be80e3508356e4d094281663a28"
+    },
+    "source_repo": "thanh727/continuous-evolution-engine-open-beta",
+    "source_tree_sha256": "d5b56f543a1dcf50d45ed75573599aed3186dcbe4044f058886bd5f618bf8d20",
+    "version": "0.3.3"
+  },
+  "cro": {
+    "bundle": true,
+    "commit": "2796ad6855fe04ed7148586cb60da918c4e57168",
+    "installed_tree_sha256": "06ce0ed41c85854dd26fb7ebc7f873daf062bf75e093496f45427585e6a95c55",
+    "manifest": ".codex-plugin/plugin.json",
+    "manifest_sha256": "a7f07a1c5255fe990fa9fd1c48086d224fed5d3f5860705f64ac1e091fdd1174",
+    "marketplace": "sciric-unified-local",
+    "plugin": "cro",
+    "redistribution": "MIT; third-party dependencies are separately installed",
+    "runtime_tree_sha256": "1588a0372e48ead7c4dd54b90171342a732d8424fb6f206d368670a6827768ab",
+    "skills": {
+      "resource-director": "fc1d1e839316518dd87b78efda893dba84659469ff006ab50a2c50f520a89760"
+    },
+    "source_repo": "thanh727/codex-resource-optimizer",
+    "source_tree_sha256": "1588a0372e48ead7c4dd54b90171342a732d8424fb6f206d368670a6827768ab",
+    "version": "0.2.5"
+  },
+  "eb": {
+    "builder_archive_sha256": "888ef3a0d8936c5214753589d79be37eb760f1a1206eeda96c040481656cdeab",
+    "bundle": true,
+    "bundled_files": {
+      ".codex-plugin/plugin.json": "a820791c5b3500caaa674bc5040a06af5edf2044cff020460144609f893769d5",
+      "CEE-MANIFEST.json": "9e48bb7d86a6536ab3634636775a78a3a7dadc4fcef0ac2d1d297e15092b45e3",
+      "shared/editorial.py": "21e193feef4ebc29a7c169aabe7e3ff5b3a624501201e5563f317f152e85f279",
+      "skills/editorial-board/SKILL.md": "01e4b5c2efb247771267c20565783deae8a0205c2fbcee3456ff56a0b8727559",
+      "skills/editorial-editor/SKILL.md": "62d1e55a11f06d8a348725f2f1d6e015a5509ae7518c0033ee39459374f53dcb"
+    },
+    "manifest": ".codex-plugin/plugin.json",
+    "manifest_sha256": "a820791c5b3500caaa674bc5040a06af5edf2044cff020460144609f893769d5",
+    "marketplace": "sciric-unified-local",
+    "plugin": "editorial-board",
+    "reuse_marketplaces": [
+      "cee-build-editorial-board"
+    ],
+    "skills": {
+      "editorial-board": "01e4b5c2efb247771267c20565783deae8a0205c2fbcee3456ff56a0b8727559",
+      "editorial-editor": "62d1e55a11f06d8a348725f2f1d6e015a5509ae7518c0033ee39459374f53dcb"
+    },
+    "version": "0.1.0"
+  }
+}

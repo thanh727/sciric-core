@@ -1,0 +1,6 @@
+{
+  "name": "sciric-unified",
+  "version": "0.1.1",
+  "description": "Route local scientific workflows through the SciRIC Core.",
+  "skills": "./skills/"
+}

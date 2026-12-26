@@ -1,0 +1,3 @@
+interface:
+  display_name: "Scientific Campaign Orchestrator"
+  short_description: "Resumable pipeline campaigns with STOP and 20-pipeline pause"

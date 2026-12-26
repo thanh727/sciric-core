@@ -1,0 +1,162 @@
+{
+  "baseline": "60ffb1d9f281776d0f46a765878bd737bc1bb3fe",
+  "capabilities": [
+    {
+      "capability": "resource-director",
+      "entrypoint": "$cro:resource-director",
+      "module": "cro",
+      "version": "0.2.5"
+    },
+    {
+      "capability": "cee-last",
+      "entrypoint": "$cee:cee-last",
+      "module": "cee",
+      "version": "0.3.3"
+    },
+    {
+      "capability": "academic-slide-design",
+      "entrypoint": "$academic-presentation-studio:academic-slide-design",
+      "module": "aps",
+      "version": "0.4.2"
+    },
+    {
+      "capability": "academic-storytelling",
+      "entrypoint": "$academic-presentation-studio:academic-storytelling",
+      "module": "aps",
+      "version": "0.4.2"
+    },
+    {
+      "capability": "narrated-presentation-production",
+      "entrypoint": "$academic-presentation-studio:narrated-presentation-production",
+      "module": "aps",
+      "version": "0.4.2"
+    },
+    {
+      "capability": "powerpoint-production",
+      "entrypoint": "$academic-presentation-studio:powerpoint-production",
+      "module": "aps",
+      "version": "0.4.2"
+    },
+    {
+      "capability": "presentation-director",
+      "entrypoint": "$academic-presentation-studio:presentation-director",
+      "module": "aps",
+      "version": "0.4.2"
+    },
+    {
+      "capability": "presentation-personalization",
+      "entrypoint": "$academic-presentation-studio:presentation-personalization",
+      "module": "aps",
+      "version": "0.4.2"
+    },
+    {
+      "capability": "scientific-asset-production",
+      "entrypoint": "$academic-presentation-studio:scientific-asset-production",
+      "module": "aps",
+      "version": "0.4.2"
+    },
+    {
+      "capability": "bioinformatics-maintenance",
+      "entrypoint": "$bioinformatics-software-studio:bioinformatics-maintenance",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "bioinformatics-pipeline-research",
+      "entrypoint": "$bioinformatics-software-studio:bioinformatics-pipeline-research",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "bioinformatics-tool-integration",
+      "entrypoint": "$bioinformatics-software-studio:bioinformatics-tool-integration",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "novice-usability-lab",
+      "entrypoint": "$bioinformatics-software-studio:novice-usability-lab",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "scientific-campaign-orchestrator",
+      "entrypoint": "$bioinformatics-software-studio:scientific-campaign-orchestrator",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "scientific-data-lifecycle",
+      "entrypoint": "$bioinformatics-software-studio:scientific-data-lifecycle",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "scientific-product-blueprint",
+      "entrypoint": "$bioinformatics-software-studio:scientific-product-blueprint",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "scientific-release-qa",
+      "entrypoint": "$bioinformatics-software-studio:scientific-release-qa",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "scientific-studio-orchestrator",
+      "entrypoint": "$bioinformatics-software-studio:scientific-studio-orchestrator",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "scientific-validation",
+      "entrypoint": "$bioinformatics-software-studio:scientific-validation",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "scientific-workbench-ux",
+      "entrypoint": "$bioinformatics-software-studio:scientific-workbench-ux",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "scientific-workflow-composition",
+      "entrypoint": "$bioinformatics-software-studio:scientific-workflow-composition",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "studio-plugin-maintenance",
+      "entrypoint": "$bioinformatics-software-studio:studio-plugin-maintenance",
+      "module": "bss",
+      "version": "0.6.2"
+    },
+    {
+      "capability": "cee-build-plugin",
+      "entrypoint": "$cee:cee-build-plugin",
+      "module": "builder-plugin",
+      "version": "0.3.3"
+    },
+    {
+      "capability": "cee-build-skill",
+      "entrypoint": "$cee:cee-build-skill",
+      "module": "builder-skill",
+      "version": "0.3.3"
+    },
+    {
+      "capability": "editorial-board",
+      "entrypoint": "$editorial-board:editorial-board",
+      "module": "eb",
+      "version": "0.1.0"
+    },
+    {
+      "capability": "editorial-editor",
+      "entrypoint": "$editorial-board:editorial-editor",
+      "module": "eb",
+      "version": "0.1.0"
+    }
+  ],
+  "distribution": "open-beta"
+}

@@ -1,0 +1,51 @@
+{
+  "academic-presentation-studio": {
+    "commit": "09f2ab50a94cfa9355bbaba5bbe2242c15748f32",
+    "complete_tree": true,
+    "selected_blobs": {
+      "plugins/academic-presentation-studio/.codex-plugin/plugin.json": "333873124d636671e48be88a32a7dffb8efe6452"
+    }
+  },
+  "academic-presentation-studio-open-beta": {
+    "commit": "cc68d990a22c19f27b1aecddb018e54226b5f31b",
+    "complete_tree": true,
+    "selected_blobs": {
+      "plugins/academic-presentation-studio/.codex-plugin/plugin.json": "333873124d636671e48be88a32a7dffb8efe6452"
+    }
+  },
+  "bioinformatics-software-studio": {
+    "commit": "99715f704c668c76e6cb6131442deed0833d7308",
+    "complete_tree": true,
+    "selected_blobs": {
+      ".codex-plugin/plugin.json": "f4f940afdeb1a1c67aef5135a5c31a857046e89d"
+    }
+  },
+  "bioinformatics-software-studio-open-beta": {
+    "commit": "99715f704c668c76e6cb6131442deed0833d7308",
+    "complete_tree": true,
+    "selected_blobs": {
+      ".codex-plugin/plugin.json": "f4f940afdeb1a1c67aef5135a5c31a857046e89d"
+    }
+  },
+  "codex-resource-optimizer": {
+    "commit": "2796ad6855fe04ed7148586cb60da918c4e57168",
+    "complete_tree": true,
+    "selected_blobs": {
+      "plugins/cro/.codex-plugin/plugin.json": "509eae2c528db6667be4adc3c77db4172913f5a5"
+    }
+  },
+  "continuous-evolution-engine": {
+    "commit": "ec0f2dc7c89abab2c64edf6c58ddc5f98089aa97",
+    "complete_tree": true,
+    "selected_blobs": {
+      "plugins/cee/.codex-plugin/plugin.json": "ffd795c4d88bcfcd53b0bbcb335cc56790067c5a"
+    }
+  },
+  "continuous-evolution-engine-open-beta": {
+    "commit": "e6a63f91a3bf1216527935e31bc8897529d0aa72",
+    "complete_tree": true,
+    "selected_blobs": {
+      "plugins/cee/.codex-plugin/plugin.json": "ffd795c4d88bcfcd53b0bbcb335cc56790067c5a"
+    }
+  }
+}

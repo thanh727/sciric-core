@@ -1,0 +1,10 @@
+{
+  "name": "cee",
+  "version": "0.3.3",
+  "description": "Build Codex skills and plugins, and preserve scoped operational learning.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Continuous Evolution Engine",
+    "shortDescription": "Preserve reusable operational evidence locally."
+  }
+}

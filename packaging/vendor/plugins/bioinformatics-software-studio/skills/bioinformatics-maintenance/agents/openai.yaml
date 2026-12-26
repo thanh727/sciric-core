@@ -1,0 +1,3 @@
+interface:
+  display_name: "Bioinformatics Maintenance"
+  short_description: "Upgrade scientific applications without losing old results"

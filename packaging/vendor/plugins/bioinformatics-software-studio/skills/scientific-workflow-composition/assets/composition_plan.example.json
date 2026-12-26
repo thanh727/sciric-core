@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "request": {
+    "goal": "Demonstration only: bacterial variant detection",
+    "assay": "bacterial-wgs",
+    "organism": "bacterium",
+    "study_design": "single-isolate",
+    "input_types": ["paired-reads"],
+    "biological_replicates": 1,
+    "required_outputs": ["variants"]
+  },
+  "registry_snapshot": {
+    "id": "SYNTHETIC_EXAMPLE_NOT_A_REAL_INSTALLATION",
+    "capabilities": [
+      {"id": "qc", "status": "VALIDATED_REUSABLE", "assays": ["bacterial-wgs"], "organisms": ["bacterium"], "inputs": [{"port": "reads", "type": "paired-reads"}], "outputs": [{"port": "clean", "type": "clean-reads"}]},
+      {"id": "align", "status": "VALIDATED_REUSABLE", "assays": ["bacterial-wgs"], "organisms": ["bacterium"], "inputs": [{"port": "reads", "type": "clean-reads"}], "outputs": [{"port": "mapped", "type": "sorted-bam"}]},
+      {"id": "call", "status": "VALIDATED_REUSABLE", "assays": ["bacterial-wgs"], "organisms": ["bacterium"], "inputs": [{"port": "bam", "type": "sorted-bam"}], "outputs": [{"port": "vcf", "type": "variants"}]}
+    ],
+    "reference_pipelines": [
+      {"id": "example-variants", "status": "VALIDATED_REFERENCE", "validation_evidence_ids": ["DEMO-ONLY-NOT-REAL-EVIDENCE"], "supported_outputs": ["variants"],
+       "applicability": {"assays": ["bacterial-wgs"], "organisms": ["bacterium"], "input_types": ["paired-reads"], "study_designs": ["single-isolate"], "min_biological_replicates": 1},
+       "parameter_bounds": {"min_depth": {"min": 1, "max": 100}}}
+    ]
+  },
+  "decision": {
+    "route": "REUSE_REFERENCE", "rationale": "Illustrates the structural contract only, not a real scientific claim",
+    "selected_pipeline_id": "example-variants", "considered_pipelines": [{"id": "example-variants", "assessment": "MATCH", "reason": "Synthetic example: declared assay, organism, input and output match"}],
+    "parameter_overrides": {"min_depth": 10}
+  },
+  "execution": {"engine": "shared_harness", "manual_accessible": true, "new_adapter_written": false, "proposed_validation_status": "INHERITED_SCOPE"},
+  "resources": {"estimated_peak_scratch_gb": 2, "scratch_budget_gb": 4}
+}

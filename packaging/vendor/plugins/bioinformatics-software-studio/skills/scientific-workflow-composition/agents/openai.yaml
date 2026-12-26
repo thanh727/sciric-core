@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Workflow Composition"
+  short_description: "Reuse verified pipelines and compose scientific tools"
+  default_prompt: "Select an applicable validated reference workflow first; otherwise assess adaptations or zero-new-code composition using registered tools and independent scientific QA."

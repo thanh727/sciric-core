@@ -1,0 +1,77 @@
+{
+  "name": "sciric-unified-local",
+  "plugins": [
+    {
+      "category": "Productivity",
+      "name": "sciric-unified",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/sciric-unified",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "editorial-board",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/editorial-board",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "cro",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/cro",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "cee",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/cee",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "academic-presentation-studio",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/academic-presentation-studio",
+        "source": "local"
+      }
+    },
+    {
+      "category": "Productivity",
+      "name": "bioinformatics-software-studio",
+      "policy": {
+        "authentication": "ON_INSTALL",
+        "installation": "AVAILABLE"
+      },
+      "source": {
+        "path": "./plugins/bioinformatics-software-studio",
+        "source": "local"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Studio Plugin Maintenance"
+  short_description: "Version, test and distribute updates to this plugin"

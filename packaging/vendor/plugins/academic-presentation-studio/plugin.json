@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "academic-presentation-studio",
+  "version": "0.4.2",
+  "description": "Direct, produce and review academic PowerPoint presentations with verified evidence, local asset provenance and accessible delivery."
+}

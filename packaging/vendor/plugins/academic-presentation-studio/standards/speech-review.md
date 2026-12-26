@@ -1,0 +1,36 @@
+# Autonomous speech review and multilingual narration
+
+## Production workflow
+
+Use the Presenter Script as the speech and caption authority. In the Director, read the whole script with the intended audience and matching slides. Identify established technical terms, ambiguous names, likely language transitions and intended emphasis. The local planner analyzes sentence boundaries, core lexical patterns, context-dependent homographs and scientific numerical expressions by default. If the Director has useful additional context, it can supply exact span annotations through the execution voice's `linguistic_context` asset. This uses the existing Codex reasoning and an offline local plan. There is no second model call or external upload.
+
+The optional context JSON has `schema: 1`, the exact `script_payload_sha256` and `segments` keyed by `slide.segment`. An annotation contains zero-based Python character `start` and exclusive `end` offsets in that segment, exact `text`, intended `language` (`vi`, `en` or `la`), `category` and contextual `meaning`. Bind the JSON file by `path` and `sha256`. Keep annotations ordered and nonoverlapping. The planner checks source text, rejects stale anchors and preserves approved numeric, unit and operator spans. Retain scientific names with multiple accepted conventions. Use the existing project lexicon when a presentation needs an explicit pronunciation convention. The Synthesis Script records linguistic spans, source offsets, planned readings and provenance separately from approved narration and captions.
+
+| Backend | Verified synthesis controls | Mixed-language limits |
+|---|---|---|
+| VieNeu v3 Turbo | [Owner-selected Vietnamese default](vieneu-default.md). Pinned Trúc Ly, one contextual phoneme sequence, native CPU inference, fixed chunk limit and offline inference. | The reference received direct Owner listening. Independent ASR on a new recording cannot establish phone accuracy or naturalness. |
+| KorvaTTS 0.1.3 | Whole-utterance `vi` or `en`, one pinned conditioning asset on a track, speed and deterministic inference seed | The public API uses one language per utterance. Embedded English gets no explicit language routing through this API. |
+| Kokoro Vietnamese | One phoneme sequence and one conditioning style per whole utterance. Registered Vietnamese exceptions and eligible English spans can take phoneme inputs. | The version is a Vietnamese export. English spans use its existing SEA G2P data and supported symbol mappings. The receipt flags unsupported symbols and preserves the unverified fallback. The phoneme route alone cannot establish perceptual quality or identity. |
+| Recorded media | Source audio and source text fingerprints | Preserve the original recording. Flag defects without resynthesis. |
+
+Use one chosen backend and voice for an entire track. The execution path never combines voices for foreign terms. A failed language route or phoneme cannot justify silently changing the chosen voice, adding an online provider or inserting a different speaker.
+
+## Assessment and correction
+
+APS measures the actual 48 kHz PCM. It runs the independent multilingual Whisper base model when the cache is provisioned. It compares approximate ASR text and segment bounds with the Synthesis Script. A transcript disagreement is evidence of a discrepancy and can trigger a targeted retake. It can also be an ASR error. Numbers, signs, units and qualifiers receive their own checks. Compare the numerical evidence receipt across the source, slide and Presenter Script when present. A waveform can verify silence, clipping and measured timing. It supports inferences about rate, abrupt boundaries and loudness shifts. Exact phone timing, tones, regional variation, scientific pronunciation, speaker identity, listening comfort and natural intonation need stronger evidence. ASR timing cannot certify the linguistic boundaries of individual terms.
+
+The current Codex app-server schema exposed a local audio input. In the synthetic blind test the configured model reported that audio contents were omitted and could not distinguish a clip with a repeat. Do not represent tool output or a matching ASR result as direct listening.
+
+Use `VERIFIED` for measurements, `SUSPECTED` for inferences and `NOT_ASSESSABLE` when coverage is unavailable. Read `Speech-Review.json` for approved text, planned spans, relative ASR timing, findings, action, candidate PCM fingerprints, acceptance and stop reason. `AUTOMATED_QA_PASSED` is a qualified check of measured dimensions. `PARTIALLY_VERIFIED`, `CORRECTION_REQUIRED` and `CRITICAL_DEFECT_UNRESOLVED` qualify an export as a draft for inspection. Unusable audio stops export.
+
+Prepare a targeted retake or measure an acoustic repair independently. An improving candidate may replace initial PCM when it introduces no new material issues. Limits are two automatic attempts per affected speech unit, 128 per track and an 1,800-second elapsed cutoff for initiating further corrections. Retain the best candidate and log when correction reaches its gate or cannot improve within the limits. Use measured final PCM for frame timings, captions and actions. The transcription cache binds exact PCM, ASR model and runtime, language and method; audio regeneration keys also bind synthesis implementation and voice settings. An approved script does not change with synthesis and retakes.
+
+## First use and dependencies
+
+Run `aps.py speech-review-setup` to inspect the terms. With the user's one-time approval, run `aps.py speech-review-setup --approve-download` or add `--approve-review-download` to `narrate` or `rehearse`. APS verifies and manages the public dependencies. The model is 147,951,465 bytes and the allowance for runtime wheels is 20 MB. Allow 500 MB of free disk and approximately 1 GB of free RAM for ASR. The client must have a supported Python with binary wheels. There is no account or API key. The default cache is `~/.local/share/aps/speech-review`. A missing runtime leaves actual acoustic checks available and the content review partial. Python inference workers deny sockets and child-process calls. No audio, script or study files are part of provisioning.
+
+For independent review of an existing audio file, run `aps.py review-speech --audio input.wav --expected approved.txt --language vi --out review.json`. Use `en` for English. Long recordings obtain more useful comparisons through the managed per-unit narration path.
+
+[whisper.cpp](https://github.com/ggml-org/whisper.cpp), [Pinned MIT model and checksum source](https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin), [Pinned pywhispercpp wheel release](https://pypi.org/project/pywhispercpp/1.5.1/)
+
+Microsoft documents its Read Aloud application feature. Third-party direct endpoint clients are unofficial and have had to update endpoint behavior. No supported third-party access contract or authorized synthetic audio exchange was established for this candidate. It uses local engines. [Microsoft Read Aloud](https://support.microsoft.com/en-gb/edge/use-immersive-reader-in-microsoft-edge), [Microsoft Services Agreement](https://www.microsoft.com/en-US/servicesagreement), [Third-party client history](https://github.com/rany2/edge-tts/releases)

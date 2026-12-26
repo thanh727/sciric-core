@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "domain": "Define the biological domain and data modalities",
+    "selection_criteria": "Document the independently justified common-workflow and capability taxonomy used as denominators",
+    "inventory_snapshot": "Existing registry version, source commit and date"
+  },
+  "reference_pipelines": [],
+  "capabilities": [],
+  "compositions": []
+}

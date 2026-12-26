@@ -1,0 +1,156 @@
+[
+  {
+    "capabilities": [
+      "resource-director"
+    ],
+    "dependencies": [],
+    "entrypoints": {
+      "resource-director": "$cro:resource-director"
+    },
+    "host_requires": [
+      "tools"
+    ],
+    "id": "cro",
+    "schema": "1.0",
+    "version": "0.2.5",
+    "visibility": "local"
+  },
+  {
+    "capabilities": [
+      "cee-last"
+    ],
+    "dependencies": [],
+    "entrypoints": {
+      "cee-last": "$cee:cee-last"
+    },
+    "host_requires": [
+      "tools"
+    ],
+    "id": "cee",
+    "schema": "1.0",
+    "version": "0.3.3",
+    "visibility": "local"
+  },
+  {
+    "capabilities": [
+      "academic-slide-design",
+      "academic-storytelling",
+      "narrated-presentation-production",
+      "powerpoint-production",
+      "presentation-director",
+      "presentation-personalization",
+      "scientific-asset-production"
+    ],
+    "dependencies": [],
+    "entrypoints": {
+      "academic-slide-design": "$academic-presentation-studio:academic-slide-design",
+      "academic-storytelling": "$academic-presentation-studio:academic-storytelling",
+      "narrated-presentation-production": "$academic-presentation-studio:narrated-presentation-production",
+      "powerpoint-production": "$academic-presentation-studio:powerpoint-production",
+      "presentation-director": "$academic-presentation-studio:presentation-director",
+      "presentation-personalization": "$academic-presentation-studio:presentation-personalization",
+      "scientific-asset-production": "$academic-presentation-studio:scientific-asset-production"
+    },
+    "host_requires": [
+      "tools"
+    ],
+    "id": "aps",
+    "schema": "1.0",
+    "version": "0.4.2",
+    "visibility": "local"
+  },
+  {
+    "capabilities": [
+      "bioinformatics-maintenance",
+      "bioinformatics-pipeline-research",
+      "bioinformatics-tool-integration",
+      "novice-usability-lab",
+      "scientific-campaign-orchestrator",
+      "scientific-data-lifecycle",
+      "scientific-product-blueprint",
+      "scientific-release-qa",
+      "scientific-studio-orchestrator",
+      "scientific-validation",
+      "scientific-workbench-ux",
+      "scientific-workflow-composition",
+      "studio-plugin-maintenance"
+    ],
+    "dependencies": [],
+    "entrypoints": {
+      "bioinformatics-maintenance": "$bioinformatics-software-studio:bioinformatics-maintenance",
+      "bioinformatics-pipeline-research": "$bioinformatics-software-studio:bioinformatics-pipeline-research",
+      "bioinformatics-tool-integration": "$bioinformatics-software-studio:bioinformatics-tool-integration",
+      "novice-usability-lab": "$bioinformatics-software-studio:novice-usability-lab",
+      "scientific-campaign-orchestrator": "$bioinformatics-software-studio:scientific-campaign-orchestrator",
+      "scientific-data-lifecycle": "$bioinformatics-software-studio:scientific-data-lifecycle",
+      "scientific-product-blueprint": "$bioinformatics-software-studio:scientific-product-blueprint",
+      "scientific-release-qa": "$bioinformatics-software-studio:scientific-release-qa",
+      "scientific-studio-orchestrator": "$bioinformatics-software-studio:scientific-studio-orchestrator",
+      "scientific-validation": "$bioinformatics-software-studio:scientific-validation",
+      "scientific-workbench-ux": "$bioinformatics-software-studio:scientific-workbench-ux",
+      "scientific-workflow-composition": "$bioinformatics-software-studio:scientific-workflow-composition",
+      "studio-plugin-maintenance": "$bioinformatics-software-studio:studio-plugin-maintenance"
+    },
+    "host_requires": [
+      "tools"
+    ],
+    "id": "bss",
+    "schema": "1.0",
+    "version": "0.6.2",
+    "visibility": "local"
+  },
+  {
+    "capabilities": [
+      "cee-build-plugin"
+    ],
+    "dependencies": [
+      "cee"
+    ],
+    "entrypoints": {
+      "cee-build-plugin": "$cee:cee-build-plugin"
+    },
+    "host_requires": [
+      "tools"
+    ],
+    "id": "builder-plugin",
+    "schema": "1.0",
+    "version": "0.3.3",
+    "visibility": "local"
+  },
+  {
+    "capabilities": [
+      "cee-build-skill"
+    ],
+    "dependencies": [
+      "cee"
+    ],
+    "entrypoints": {
+      "cee-build-skill": "$cee:cee-build-skill"
+    },
+    "host_requires": [
+      "tools"
+    ],
+    "id": "builder-skill",
+    "schema": "1.0",
+    "version": "0.3.3",
+    "visibility": "local"
+  },
+  {
+    "capabilities": [
+      "editorial-board",
+      "editorial-editor"
+    ],
+    "dependencies": [],
+    "entrypoints": {
+      "editorial-board": "$editorial-board:editorial-board",
+      "editorial-editor": "$editorial-board:editorial-editor"
+    },
+    "host_requires": [
+      "tools"
+    ],
+    "id": "eb",
+    "schema": "1.0",
+    "version": "0.1.0",
+    "visibility": "local"
+  }
+]

@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "models": {
+    "korva": {
+      "source": "https://huggingface.co/danhcao/KorvaTTS",
+      "files": {
+        "onnx/duration_predictor.onnx": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/onnx/duration_predictor.onnx",
+          "size": 3573391,
+          "sha256": "c59dd540d003e781f55efc3f39807ad9939164a34dbc74eb05f39ab41b4632d7"
+        },
+        "onnx/text_encoder.onnx": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/onnx/text_encoder.onnx",
+          "size": 35678255,
+          "sha256": "4522eea5c39f68c101f27fc14758cc65311a4abfc64500ddf32e6d582de5daab"
+        },
+        "onnx/tts.json": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/onnx/tts.json",
+          "size": 8493,
+          "sha256": "d9b6bd2844a45ecccfd521b2defeaf74d45ea23e8cc099b980c1e0198c7f2365"
+        },
+        "onnx/unicode_indexer.json": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/onnx/unicode_indexer.json",
+          "size": 277676,
+          "sha256": "9bf7346e43883a81f8645c81224f786d43c5b57f3641f6e7671a7d6c493cb24f"
+        },
+        "onnx/vector_estimator.onnx": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/onnx/vector_estimator.onnx",
+          "size": 256700640,
+          "sha256": "f7a5abb7feca5e657977781953cd30997869eb54363bdcc729e848b4c7ca2702"
+        },
+        "onnx/vocoder.onnx": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/onnx/vocoder.onnx",
+          "size": 101426104,
+          "sha256": "7d305c4cc06e9cd2ac47834d90e9b97b69df316cbda75682dd0f4c17d289324f"
+        },
+        "voice_styles/khanh_vy.json": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/voice_styles/khanh_vy.json",
+          "size": 270909,
+          "sha256": "8fae3454ffb773fc0cbcdbe75625c4f2779b9a657d485416835287a95b673e8e"
+        },
+        "voice_styles/quynh_nhu.json": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/voice_styles/quynh_nhu.json",
+          "size": 271427,
+          "sha256": "3f41b6c46dd0f480989fce0a1060143310ebbc0c19e56e1dc2ccbafbf8ff973e"
+        },
+        "README.md": {
+          "url": "https://huggingface.co/danhcao/KorvaTTS/resolve/3ae7a58d89aa2bc387fec6d15392e39c6df23b70/README.md",
+          "size": 10714,
+          "sha256": "bb04993da6949e3c5f02964423d6e94fc3c51378d78a678bea366147955b4cee"
+        }
+      },
+      "revision": "3ae7a58d89aa2bc387fec6d15392e39c6df23b70",
+      "languages": [
+        "vi",
+        "en"
+      ],
+      "voices": [
+        "khanh_vy",
+        "quynh_nhu"
+      ],
+      "requirements": {
+        "korvatts": "0.1.3",
+        "onnxruntime": "1.30.0",
+        "numpy": "2.4.6",
+        "soundfile": "0.14.0"
+      },
+      "license": "Apache-2.0",
+      "upstream_license": "https://github.com/dogenthq/KorvaTTS/blob/4b5aa31a3c3f11b2b3e5f5edbd675a90c81b5487/MODEL_LICENSE.md",
+      "engines": [
+        "CPUExecutionProvider"
+      ]
+    },
+    "kokoro": {
+      "source": "https://huggingface.co/contextboxai/Kokoro-Vietnamese",
+      "files": {
+        "kokoro_vi.onnx": {
+          "url": "https://huggingface.co/contextboxai/Kokoro-Vietnamese/resolve/9f210d622209fcc216fe2ac6159fed2ff381cb8a/kokoro_vi.onnx",
+          "size": 325731953,
+          "sha256": "da191277f58633649a9c0d2ae8012e80ef57ea8e2a56e30323c0f7df1ca29087"
+        },
+        "config.json": {
+          "url": "https://huggingface.co/contextboxai/Kokoro-Vietnamese/resolve/9f210d622209fcc216fe2ac6159fed2ff381cb8a/config.json",
+          "size": 2351,
+          "sha256": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f"
+        },
+        "kokoro_vi_voicepack.pt": {
+          "url": "https://huggingface.co/contextboxai/Kokoro-Vietnamese/resolve/9f210d622209fcc216fe2ac6159fed2ff381cb8a/kokoro_vi_voicepack.pt",
+          "size": 523838,
+          "sha256": "19ac1ed49f46256a8d04e434541d4836818216fe07a3a00dc0db9f3adec01fa3"
+        },
+        "README.md": {
+          "url": "https://huggingface.co/contextboxai/Kokoro-Vietnamese/resolve/9f210d622209fcc216fe2ac6159fed2ff381cb8a/README.md",
+          "size": 1551,
+          "sha256": "46239b397a0ceb9cc4d9987b260dcad45b92e15c2567efbb053cd59be757a2da"
+        },
+        "diem_trinh.npy": {
+          "sha256": "2c7f90601ea30b9a2124600c8e62eab155db1daa5bdc74f2bb66d5e1522424a4",
+          "size": 522368,
+          "derived_from": "kokoro_vi_voicepack.pt",
+          "conversion": "Verified ZIP raw storage -> float32 little endian (510, 1, 256) -> np.save(allow_pickle=False)"
+        }
+      },
+      "revision": "9f210d622209fcc216fe2ac6159fed2ff381cb8a",
+      "languages": [
+        "vi"
+      ],
+      "voices": [
+        "diem_trinh"
+      ],
+      "requirements": {
+        "onnxruntime": "1.30.0",
+        "vig2p": "0.1.2",
+        "numpy": "2.4.6",
+        "soundfile": "0.14.0"
+      },
+      "license": "Apache-2.0",
+      "upstream_license": "https://huggingface.co/contextboxai/Kokoro-Vietnamese",
+      "engines": [
+        "CPUExecutionProvider"
+      ]
+    },
+    "vieneu": {
+      "revision": "61b85e3d937fbbacb387714180e8182823512523",
+      "languages": [
+        "vi"
+      ],
+      "voices": [
+        "truc_ly"
+      ],
+      "requirements": {
+        "sea-g2p": "0.11.0"
+      },
+      "engines": [
+        "audio.cpp 0.9.8-mr3-acemusic/d6b1e19f, Apple Silicon CPU, BF16"
+      ],
+      "license": "Apache-2.0",
+      "upstream_license": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/blob/main/LICENSE",
+      "files": {
+        "vieneu-v3-turbo-bf16.gguf": {
+          "size": 292024704,
+          "sha256": "c9c23d51989382e27730077c2373023bcfb0891db63a1efec97fd73b4bd6b7dc",
+          "url": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/resolve/61b85e3d937fbbacb387714180e8182823512523/gguf/vieneu-v3-turbo-bf16.gguf"
+        },
+        "truc_ly/ref_codes.txt": {
+          "size": 3737,
+          "sha256": "8d4fc8795ae19bf23f86fa2ed26843ebb0d6ec14a6a4488a821d951766ee74e5",
+          "url": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/resolve/61b85e3d937fbbacb387714180e8182823512523/gguf/voices/truc_ly/ref_codes.txt"
+        },
+        "truc_ly/speaker.emb.txt": {
+          "size": 2211,
+          "sha256": "eb918bb627224ae35385cd129324c2e3bd393dfea9ffe0cf732bf5b8667bd433",
+          "url": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Turbo/resolve/61b85e3d937fbbacb387714180e8182823512523/gguf/voices/truc_ly/speaker.emb.txt"
+        },
+        "audiocpp_cli": {
+          "size": 48775904,
+          "sha256": "297f3b07152a7816c7bac3b6d492e773b3c15e25c4dd2f203a383081fc7ab789"
+        }
+      }
+    }
+  }
+}

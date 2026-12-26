@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "name": "APS neutral academic (fallback, not personalized)",
+  "font": "DejaVu Sans",
+  "title_pt": 32,
+  "body_pt": 22,
+  "label_pt": 16,
+  "tick_pt": 14,
+  "caption_pt": 13,
+  "reference_pt": 11,
+  "background": "#FFFFFF",
+  "foreground": "#20272B",
+  "primary": "#204C66",
+  "secondary": "#9A6542",
+  "grid": "#DFE4E8",
+  "group_colors": {},
+  "min_dpi": 150
+}

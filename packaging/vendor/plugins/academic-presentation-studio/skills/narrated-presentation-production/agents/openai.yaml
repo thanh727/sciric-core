@@ -1,0 +1,4 @@
+interface:
+  display_name: "Narrated Presentation Production"
+  short_description: "Render approved narration, cues and captions"
+  default_prompt: "Use $narrated-presentation-production to render a narrated video from my approved PowerPoint and Presenter Script."

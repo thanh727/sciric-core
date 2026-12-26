@@ -1,0 +1,1 @@
+{"name":"cro","version":"0.2.5","description":"Resource telemetry, persistent Observe knowledge and opt-in local workflow orchestration.","skills":"./skills/","interface":{"displayName":"Codex Resource Optimizer","shortDescription":"Measure resource use and coordinate approved task execution."}}

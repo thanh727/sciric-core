@@ -1,0 +1,3 @@
+interface:
+  display_name: "Scientific Data Lifecycle"
+  short_description: "Archive scientific results and prune safe managed data"

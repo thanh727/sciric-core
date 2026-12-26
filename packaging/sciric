@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+root = Path(os.environ.get("SCIRIC_STATE", Path.home() / ".local/share/sciric-open-beta")).expanduser().resolve()
+try:
+    active = json.loads((root / "release.json").read_text())["active"]
+    if active is None and sys.argv[1:2] in (["rollback"], ["update"]):
+        active = json.loads((root / "release.json").read_text())["previous"]
+    if not isinstance(active, str) or not re.fullmatch(r"[a-f0-9]{64}", active):
+        raise ValueError("no valid active SciRIC release")
+    release = root / "releases" / active
+    if not (release / "sciric" / "__main__.py").is_file():
+        raise ValueError("active SciRIC release is missing")
+except (OSError, ValueError, KeyError) as error:
+    sys.exit(f"sciric: {error}")
+os.environ.pop("PYTHONPATH", None)
+sys.path.insert(0, str(release))
+from sciric.cli import main
+raise SystemExit(main())

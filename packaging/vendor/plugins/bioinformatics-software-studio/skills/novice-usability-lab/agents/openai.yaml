@@ -1,0 +1,3 @@
+interface:
+  display_name: "Novice Usability Lab"
+  short_description: "Run five simulated student browser usability reviews"

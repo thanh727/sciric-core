@@ -1,0 +1,26 @@
+{
+  "name": "bioinformatics-software-studio",
+  "version": "0.6.2",
+  "description": "Researcher-first scientific development across repositories. Adds opt-in local continuous Codex campaign orchestration with persistent STOP/resume, pause after 20 validated new pipelines, dual-track pipeline/tool coverage, independent QA and results-only archiving.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Bioinformatics Software Studio",
+    "shortDescription": "Build scientific software",
+    "longDescription": "A reusable scientific software development studio with independent scientific engineering, UX, validation, release and maintenance skills.",
+    "developerName": "Private Development",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Scientific software engineering",
+      "Evidence-backed pipeline research and discovery",
+      "Independent validation",
+      "Researcher UX",
+      "Maintenance and release",
+      "Results-only archive lifecycle",
+      "Validated pipeline reuse and scientific workflow composition",
+      "Dual coverage metrics",
+      "Opt-in continuous research-to-build campaigns with safety gates and STOP/resume"
+    ],
+    "logo": "./assets/logo.svg",
+    "composerIcon": "./assets/composer-icon.svg"
+  }
+}
